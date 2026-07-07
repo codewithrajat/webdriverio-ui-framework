@@ -1,0 +1,13 @@
+node_modules/
+
+# WDIO / test artifacts
+logs/
+.wdio/
+allure-results/
+allure-report/
+*.log
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/

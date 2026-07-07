@@ -1,0 +1,22 @@
+{
+  "name": "webdriverio-ui-framework",
+  "version": "1.0.0",
+  "description": "WebDriverIO + TypeScript UI automation framework (Page Object Model) for the Swag Labs demo app",
+  "type": "module",
+  "scripts": {
+    "test": "wdio run ./wdio.conf.ts",
+    "test:headed": "HEADLESS=false wdio run ./wdio.conf.ts",
+    "test:login": "wdio run ./wdio.conf.ts --spec ./test/specs/login.spec.ts"
+  },
+  "keywords": ["webdriverio", "wdio", "typescript", "automation", "page-object-model", "e2e", "qa"],
+  "license": "MIT",
+  "devDependencies": {
+    "@wdio/cli": "^9.2.8",
+    "@wdio/local-runner": "^9.2.8",
+    "@wdio/mocha-framework": "^9.2.8",
+    "@wdio/spec-reporter": "^9.2.8",
+    "@types/node": "^22.7.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.2"
+  }
+}
